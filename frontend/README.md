@@ -1,6 +1,10 @@
 # BuyNext – Full Stack E-Commerce Application
 
 BuyNext is a full-stack e-commerce web application developed using React, Spring Boot, and MySQL. It provides a smooth online shopping experience with product browsing, cart management, wishlist, secure authentication, and order management.
+## Homepage Preview
+![BuyNext Homepage](buynext-homepage.png)
+
+
 
 ## Technologies Used
 
