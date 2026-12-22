@@ -1,16 +1,103 @@
-# React + Vite
+# BuyNext – Full Stack E-Commerce Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+BuyNext is a full-stack e-commerce web application developed using React, Spring Boot, and MySQL. It provides a smooth online shopping experience with product browsing, cart management, wishlist, secure authentication, and order management.
 
-Currently, two official plugins are available:
+## Technologies Used
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### Frontend
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
 
-## React Compiler
+### Backend
+- Java
+- Spring Boot
+- Spring Security
+- Spring Data JPA
+- Maven
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### Database & Services
+- MySQL
+- Cloudinary
+- REST API
 
-## Expanding the ESLint configuration
+## Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- User Registration and Login
+- Product Listing and Product Details
+- Product Search and Category Filtering
+- Shopping Cart Management
+- Wishlist Management
+- Checkout and Order Placement
+- My Orders
+- Customer Profile Management
+- Product Reviews and Ratings
+- Admin Login and Dashboard
+- Admin Product Management
+- Admin Order Management
+- Product Image Upload using Cloudinary
+- Responsive User Interface
+
+## Project Structure
+
+```text
+BuyNext/
+├── backend/
+│   └── backend/
+│       ├── src/
+│       └── pom.xml
+└── frontend/
+    ├── public/
+    ├── src/
+    │   ├── pages/
+    │   ├── assets/
+    │   ├── App.jsx
+    │   └── main.jsx
+    ├── package.json
+    └── README.md
+```
+
+## How to Run the Project
+
+### Frontend
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Frontend URL: http://localhost:5173
+
+### Backend
+
+Open the backend project in IntelliJ IDEA and configure the required database and Cloudinary environment variables.
+
+Run the `BackendApplication.java` file.
+
+Backend URL: http://localhost:8080
+
+## Database Configuration
+
+Create a MySQL database named:
+
+`buynext_db`
+
+Configure the required environment variables:
+
+- DB_URL
+- DB_USERNAME
+- DB_PASSWORD
+- ADMIN_EMAIL
+- ADMIN_PASSWORD
+- CLOUDINARY_CLOUD_NAME
+- CLOUDINARY_API_KEY
+- CLOUDINARY_API_SECRET
+
+Keep private credentials outside the Git repository.
+
+## Developer
+
+Developed as a Full Stack E-Commerce Project using React, Spring Boot, and MySQL.
