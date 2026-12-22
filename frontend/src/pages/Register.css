@@ -1,0 +1,263 @@
+
+.register-page {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    background: #FFF7ED;
+}
+
+/* LEFT SIDE */
+
+.register-left {
+    background: #292524;
+    color: #FFFFFF;
+    padding: 45px 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.register-logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #FFFFFF;
+    font-size: 27px;
+    font-weight: 800;
+}
+
+.register-logo svg {
+    color: #EA580C;
+}
+
+.register-logo span span {
+    color: #EA580C;
+}
+
+.register-content {
+    max-width: 470px;
+}
+
+.register-tagline {
+    color: #FB923C;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.register-content h1 {
+    font-size: clamp(38px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.register-content h1 span {
+    color: #FB923C;
+}
+
+.register-description {
+    color: #D6D3D1;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.register-left-footer {
+    color: #A8A29E;
+    font-size: 13px;
+}
+
+/* RIGHT SIDE */
+
+.register-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 30px;
+    background: #FFF7ED;
+}
+
+.register-form-container {
+    width: 100%;
+    max-width: 430px;
+}
+
+.register-back-home {
+    display: inline-block;
+    color: #78716C;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.register-back-home:hover {
+    color: #EA580C;
+}
+
+.register-heading {
+    margin-bottom: 25px;
+}
+
+.register-heading h2 {
+    font-size: 34px;
+    color: #292524;
+    margin-bottom: 9px;
+}
+
+.register-heading p {
+    color: #78716C;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* FORM */
+
+.register-field {
+    margin-bottom: 17px;
+}
+
+.register-field label {
+    display: block;
+    color: #292524;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.register-input {
+    width: 100%;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0 14px;
+    border: 1px solid #E7D8CA;
+    border-radius: 9px;
+    background: #FFFFFF;
+    color: #A8A29E;
+    transition: 0.3s;
+}
+
+.register-input:focus-within {
+    border-color: #EA580C;
+    box-shadow: 0 0 0 3px rgba(234, 88, 12, 0.10);
+}
+
+.register-input input {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #292524;
+    font-size: 14px;
+}
+
+.register-input input::placeholder {
+    color: #A8A29E;
+}
+
+.register-password {
+    position: relative;
+}
+
+.register-password-toggle {
+    border: none;
+    background: transparent;
+    color: #78716C;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.register-terms {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #57534E;
+    font-size: 13px;
+    margin: 20px 0;
+}
+
+.register-terms input {
+    accent-color: #EA580C;
+}
+
+.register-terms a {
+    color: #EA580C;
+    font-weight: 700;
+}
+
+.register-submit {
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 9px;
+    background: #EA580C;
+    color: #FFFFFF;
+    font-size: 15px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.register-submit:hover {
+    background: #C2410C;
+    transform: translateY(-2px);
+}
+
+.register-login {
+    text-align: center;
+    margin-top: 22px;
+    color: #78716C;
+    font-size: 14px;
+}
+
+.register-login a {
+    color: #EA580C;
+    font-weight: 700;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 800px) {
+    .register-page {
+        grid-template-columns: 1fr;
+    }
+
+    .register-left {
+        min-height: 280px;
+        padding: 30px;
+    }
+
+    .register-content {
+        margin: 45px 0;
+    }
+
+    .register-left-footer {
+        display: none;
+    }
+
+    .register-right {
+        padding: 40px 25px;
+    }
+}
+
+@media (max-width: 450px) {
+    .register-left {
+        padding: 25px;
+    }
+
+    .register-content h1 {
+        font-size: 36px;
+    }
+
+    .register-heading h2 {
+        font-size: 29px;
+    }
+}
